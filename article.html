@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon parcours dans le développement web — Aristote Babas</title>
+  </head>
+  <body>
+    <!-- ====== EN-TÊTE PRINCIPAL ====== -->
+    <header>
+      <h1>Blog Développement Web</h1>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#article">Article</a></li>
+          <li><a href="#commentaires">Commentaires</a></li>
+          <li><a href="#sidebar">À propos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ====== CONTENU PRINCIPAL ====== -->
+    <main>
+      <!-- ====== ARTICLE ====== -->
+      <article id="article" aria-labelledby="article-title">
+        <header>
+          <h2 id="article-title">
+            Mon parcours dans le développement web : de la curiosité à la
+            création d'applications
+          </h2>
+          <p>Catégorie : <strong>Mon parcours de développeur</strong></p>
+          <p>
+            Par <strong>Aristote Babas</strong> —
+            <time datetime="2026-07-03">3 juillet 2026</time>
+          </p>
+          <p>
+            Tags : HTML, CSS, JavaScript, PHP, Symfony, Laravel, Développement
+            Web, Full Stack
+          </p>
+        </header>
+
+        <!-- Section 1 -->
+        <section>
+          <h3>Le point de départ</h3>
+          <p>
+            Je m'appelle <strong>Aristote Babas</strong>, développeur web
+            passionné par la création d'applications modernes et performantes.
+          </p>
+          <p>
+            J'ai commencé avec peu de ressources mais une forte envie
+            d'apprendre. Grâce à la pratique et à la persévérance, j'ai
+            progressivement développé des compétences solides en développement
+            web.
+          </p>
+
+          <!-- Figure avec image et légende -->
+          <figure>
+            <img
+              src="images/evolution.png"
+              alt="Illustration représentant l'évolution d'un développeur web, avec des icônes de code, de serveur et de croissance."
+              width="800"
+              height="300"
+            />
+            <figcaption>
+              Mon évolution vue à travers les projets et les technologies
+              maîtrisées.
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- Section 2 -->
+        <section>
+          <h3>Mon évolution</h3>
+          <p>
+            Au cours de mon parcours, j'ai conçu plusieurs projets, notamment
+            des API REST avec Symfony, des applications de gestion et des
+            interfaces web modernes.
+          </p>
+          <ul>
+            <li>Développement d'API REST avec Symfony</li>
+            <li>Applications de gestion</li>
+            <li>Versionnement avec Git et GitHub</li>
+            <li>Interfaces responsives en HTML et CSS</li>
+            <li>Apprentissage continu de Laravel et JavaScript</li>
+          </ul>
+        </section>
+
+        <!-- Section 3 : TABLEAU -->
+        <section>
+          <h3>Les difficultés rencontrées</h3>
+          <table
+            border="1"
+            aria-label="Tableau des obstacles et solutions rencontrés par le développeur"
+          >
+            <thead>
+              <tr>
+                <th>Obstacle</th>
+                <th>Solution</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Connexion Internet instable</td>
+                <td>Téléchargement des ressources et travail hors ligne</td>
+              </tr>
+              <tr>
+                <td>Matériel limité</td>
+                <td>Optimisation de l'environnement de développement</td>
+              </tr>
+              <tr>
+                <td>Erreurs fréquentes</td>
+                <td>Lecture de la documentation et pratique quotidienne</td>
+              </tr>
+              <tr>
+                <td>Manque d'expérience</td>
+                <td>Création de projets personnels</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Section 4 : BLOCKQUOTE -->
+        <section>
+          <h3>Ce que j'ai appris</h3>
+          <blockquote>
+            <p>
+              « Chaque application commence par une idée, mais c'est la
+              persévérance qui la transforme en réalité. »
+            </p>
+            <footer><cite>Aristote Babas</cite></footer>
+          </blockquote>
+          <p>
+            Le développement web m'a appris à résoudre des problèmes, travailler
+            avec méthode et produire un code clair et maintenable.
+          </p>
+        </section>
+
+        <!-- Section 5 : liste ordonnée -->
+        <section>
+          <h3>Conseils aux débutants</h3>
+          <ol>
+            <li>Maîtriser les bases.</li>
+            <li>Pratiquer tous les jours.</li>
+            <li>Créer des projets personnels.</li>
+            <li>Utiliser Git dès le début.</li>
+            <li>Lire la documentation officielle.</li>
+            <li>Ne jamais abandonner face aux erreurs.</li>
+          </ol>
+        </section>
+
+        <footer>
+          <p>Article rédigé par <strong>Aristote Babas</strong>.</p>
+        </footer>
+      </article>
+
+      <!-- ====== SECTION COMMENTAIRES ====== -->
+      <section id="commentaires" aria-labelledby="comments-title">
+        <h2 id="comments-title">Commentaires</h2>
+
+        <article>
+          <h3>Jean</h3>
+          <p>Article inspirant, merci pour ce partage.</p>
+        </article>
+
+        <article>
+          <h3>Grâce</h3>
+          <p>Ton parcours montre que la persévérance paie.</p>
+        </article>
+
+        <h3>Laisser un commentaire</h3>
+        <form action="#" method="post" aria-label="Formulaire de commentaire">
+          <div>
+            <label for="nom">Nom</label><br />
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div>
+            <label for="email">Email</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div>
+            <label for="commentaire">Commentaire</label><br />
+            <textarea
+              id="commentaire"
+              name="commentaire"
+              rows="6"
+              required
+              aria-required="true"
+            ></textarea>
+          </div>
+          <button type="submit">Publier</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- ====== SIDEBAR (ASIDE) ====== -->
+    <aside id="sidebar" aria-labelledby="about-title">
+      <h2 id="about-title">À propos</h2>
+      <p>
+        Je suis développeur web Full Stack en formation continue, passionné par
+        Symfony, Laravel et les technologies du Web.
+      </p>
+
+      <h3>Articles récents</h3>
+      <ul>
+        <li>Créer une API REST avec Symfony</li>
+        <li>Bien débuter avec Git</li>
+        <li>Pourquoi apprendre HTML avant les frameworks</li>
+      </ul>
+    </aside>
+
+    <!-- ====== PIED DE PAGE ====== -->
+    <footer>
+      <p>&copy; 2026 Aristote Babas — Blog Développement Web</p>
+      <p>Projet HTML5 — AKIENI Academy</p>
+    </footer>
+  </body>
+</html>
